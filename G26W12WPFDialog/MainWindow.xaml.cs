@@ -15,7 +15,7 @@ public partial class MainWindow : Window
         if (dialog.ShowDialog() != true)
             return;
 
-        ResultText.Text += $"{dialog.Faction}의 {dialog.MSModel} {dialog.MSName}{(HasJongsung(dialog.MSName) ? "이" : "가")} 추가되었습니다.\n";
+        ResultText.Text += $"{dialog.Faction}의 {dialog.MSModel} {dialog.MSName.WithSubject()} 추가되었습니다.\n";
     }
 
     public static bool HasJongsung(string str)
